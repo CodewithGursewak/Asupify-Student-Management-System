@@ -1,0 +1,58 @@
+.attendance-controls {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.attendance-summary {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.att-pill {
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.status-radio-group {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.status-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.status-btn.active-Present {
+  background: var(--success-soft);
+  border-color: var(--success);
+  color: #047857;
+}
+
+.status-btn.active-Late {
+  background: var(--warning-soft);
+  border-color: var(--warning);
+  color: #b45309;
+}
+
+.status-btn.active-Absent {
+  background: var(--danger-soft);
+  border-color: var(--danger);
+  color: #b91c1c;
+}

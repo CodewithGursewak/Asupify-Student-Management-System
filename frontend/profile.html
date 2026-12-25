@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile — StudentMS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+  <link rel="stylesheet" href="css/profile.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar"></aside>
+    <div class="main-wrapper">
+      <header id="topbar" class="topbar"></header>
+      <main class="page-content">
+        <div class="page-header">
+          <div>
+            <h1>My Profile</h1>
+            <p class="page-subtitle">Manage your administrator account details.</p>
+          </div>
+        </div>
+
+        <section class="profile-banner">
+          <div class="profile-identity">
+            <img id="profileAvatar" src="assets/images/admin-avatar.png" alt="Avatar" />
+            <div>
+              <h2 id="profileNameHeading">Loading...</h2>
+              <p id="profileRoleText"></p>
+            </div>
+          </div>
+        </section>
+
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">Account Information</h2>
+          </div>
+          <div class="card-body">
+            <form id="profileForm" class="form-grid">
+              <div class="form-group">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" id="name" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" class="form-control" disabled />
+              </div>
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone</label>
+                <input type="text" id="phone" class="form-control" />
+              </div>
+              <div class="form-group">
+                <label for="department" class="form-label">Department</label>
+                <input type="text" id="department" class="form-control" />
+              </div>
+              <div class="form-group full-width">
+                <label for="bio" class="form-label">Bio</label>
+                <textarea id="bio" rows="3" class="form-control"></textarea>
+              </div>
+              <div class="form-group full-width form-actions">
+                <button type="submit" class="btn btn-primary">Update Profile</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="js/profile.js"></script>
+</body>
+</html>

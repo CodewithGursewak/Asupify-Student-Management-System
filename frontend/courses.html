@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses — StudentMS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+  <link rel="stylesheet" href="css/students.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar"></aside>
+    <div class="main-wrapper">
+      <header id="topbar" class="topbar"></header>
+      <main class="page-content">
+        <div class="page-header">
+          <div>
+            <h1>Courses &amp; Programs</h1>
+            <p class="page-subtitle">Manage academic courses, instructors, and credit hours.</p>
+          </div>
+          <button id="addCourseBtn" class="btn btn-primary">+ Add Course</button>
+        </div>
+
+        <div class="card">
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Code</th>
+                  <th>Course Name</th>
+                  <th>Department</th>
+                  <th>Instructor</th>
+                  <th>Credits</th>
+                  <th>Enrolled</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="coursesTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="courseModal" class="modal-overlay">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="courseModalTitle" class="card-title">Add Course</h3>
+        <button id="closeCourseModal" class="btn btn-ghost btn-sm">&times;</button>
+      </div>
+      <form id="courseForm">
+        <div class="modal-body form-grid">
+          <div class="form-group">
+            <label for="code" class="form-label">Course Code *</label>
+            <input type="text" id="code" name="code" class="form-control" placeholder="CS202" required />
+          </div>
+          <div class="form-group">
+            <label for="credits" class="form-label">Credits</label>
+            <input type="number" id="credits" name="credits" class="form-control" value="3" min="1" max="6" />
+          </div>
+          <div class="form-group full-width">
+            <label for="name" class="form-label">Course Name *</label>
+            <input type="text" id="name" name="name" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="department" class="form-label">Department *</label>
+            <input type="text" id="department" name="department" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="instructor" class="form-label">Instructor *</label>
+            <input type="text" id="instructor" name="instructor" class="form-control" required />
+          </div>
+          <div class="form-group full-width">
+            <label for="schedule" class="form-label">Schedule</label>
+            <input type="text" id="schedule" name="schedule" class="form-control" placeholder="Mon/Wed 10:00 AM" />
+          </div>
+          <div class="form-group full-width">
+            <label for="description" class="form-label">Description</label>
+            <textarea id="description" name="description" rows="2" class="form-control"></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary">Save Course</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="js/courses.js"></script>
+</body>
+</html>

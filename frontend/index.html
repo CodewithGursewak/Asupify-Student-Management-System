@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudentMS — Student Management System</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <style>
+    .landing-wrap {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(160deg, var(--primary-soft) 0%, var(--bg) 55%);
+    }
+    .landing-nav {
+      max-width: 1180px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .landing-hero {
+      max-width: 1180px;
+      width: 100%;
+      margin: auto;
+      padding: 48px 24px 72px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .landing-hero h1 {
+      font-size: 2.75rem;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+    }
+    .landing-hero p {
+      font-size: 1.08rem;
+      color: var(--text-secondary);
+      margin-bottom: 28px;
+      max-width: 560px;
+    }
+    .landing-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .feature-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .feature-box h3 {
+      font-size: 0.98rem;
+      margin-bottom: 6px;
+    }
+    .feature-box p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 0;
+    }
+    @media (max-width: 820px) {
+      .landing-hero { grid-template-columns: 1fr; }
+      .landing-hero h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="landing-wrap">
+    <header class="landing-nav">
+      <div class="sidebar-brand" style="border:none; padding:0;">
+        <img src="assets/images/logo.png" alt="StudentMS Logo" />
+        <span>StudentMS</span>
+      </div>
+      <div class="landing-actions">
+        <a href="login.html" class="btn btn-secondary">Sign In</a>
+        <a href="register.html" class="btn btn-primary">Get Started</a>
+      </div>
+    </header>
+
+    <main class="landing-hero">
+      <div>
+        <span class="badge badge-primary" style="margin-bottom:14px;">Full-Stack Academic Platform</span>
+        <h1>Manage Student Records, Courses &amp; Attendance Effortlessly</h1>
+        <p>
+          A unified Student Management System built with a responsive web interface, RESTful backend APIs, and persistent MONGODB atlas database storage.
+        </p>
+        <div class="landing-actions">
+          <a href="login.html" class="btn btn-primary">Open Portal</a>
+          <a href="dashboard.html" class="btn btn-secondary">Go to Dashboard</a>
+        </div>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-box">
+          <h3>Student Directory</h3>
+          <p>Add, search, filter, update, and view complete student profiles.</p>
+        </div>
+        <div class="feature-box">
+          <h3>Course Catalog</h3>
+          <p>Organize departments, instructors, credits, and schedules.</p>
+        </div>
+        <div class="feature-box">
+          <h3>Daily Attendance</h3>
+          <p>Track Present, Late, and Absent statuses by course and date.</p>
+        </div>
+        <div class="feature-box">
+          <h3>Live Analytics</h3>
+          <p>Monitor enrollment counts, GPA averages, and attendance rates.</p>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script>
+    if (localStorage.getItem('sms_token')) {
+      window.location.href = 'dashboard.html';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+The application uses a clean, modern system-ui font stack ('Inter', 'Segoe UI', system-ui, -apple-system, sans-serif) for fast offline rendering. Place custom .woff2/.ttf font files in this directory if needed.

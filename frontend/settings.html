@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings — StudentMS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar"></aside>
+    <div class="main-wrapper">
+      <header id="topbar" class="topbar"></header>
+      <main class="page-content">
+        <div class="page-header">
+          <div>
+            <h1>System Settings</h1>
+            <p class="page-subtitle">Configure academic term, theme preferences, security, and exports.</p>
+          </div>
+          <button id="exportCsvBtn" class="btn btn-secondary">Export Students CSV</button>
+        </div>
+
+        <div class="card" style="margin-bottom:24px;">
+          <div class="card-header">
+            <h2 class="card-title">Institution &amp; Preferences</h2>
+          </div>
+          <div class="card-body">
+            <form id="settingsForm" class="form-grid">
+              <div class="form-group">
+                <label for="institutionName" class="form-label">Institution Name</label>
+                <input type="text" id="institutionName" class="form-control" />
+              </div>
+              <div class="form-group">
+                <label for="academicYear" class="form-label">Academic Year</label>
+                <input type="text" id="academicYear" class="form-control" />
+              </div>
+              <div class="form-group">
+                <label for="currentSemester" class="form-label">Current Semester</label>
+                <input type="text" id="currentSemester" class="form-control" />
+              </div>
+              <div class="form-group">
+                <label for="theme" class="form-label">Interface Theme</label>
+                <select id="theme" class="form-control">
+                  <option value="light">Light Mode</option>
+                  <option value="dark">Dark Mode</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="attendanceThreshold" class="form-label">Minimum Attendance (%)</label>
+                <input type="number" id="attendanceThreshold" class="form-control" min="0" max="100" />
+              </div>
+              <div class="form-group" style="justify-content:center;">
+                <label style="display:flex; align-items:center; gap:8px; cursor:pointer; margin-top:20px;">
+                  <input type="checkbox" id="emailNotifications" />
+                  <span class="form-label" style="margin:0;">Enable Email Notifications</span>
+                </label>
+              </div>
+              <div class="form-group full-width form-actions">
+                <button type="submit" class="btn btn-primary">Save Settings</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">Change Password</h2>
+          </div>
+          <div class="card-body">
+            <form id="passwordForm" class="form-grid">
+              <div class="form-group">
+                <label for="currentPassword" class="form-label">Current Password</label>
+                <input type="password" id="currentPassword" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label for="newPassword" class="form-label">New Password (min 6 chars)</label>
+                <input type="password" id="newPassword" class="form-control" minlength="6" required />
+              </div>
+              <div class="form-group full-width form-actions">
+                <button type="submit" class="btn btn-primary">Update Password</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="js/settings.js"></script>
+</body>
+</html>

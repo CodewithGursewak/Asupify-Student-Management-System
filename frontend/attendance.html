@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attendance — StudentMS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+  <link rel="stylesheet" href="css/attendance.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar"></aside>
+    <div class="main-wrapper">
+      <header id="topbar" class="topbar"></header>
+      <main class="page-content">
+        <div class="page-header">
+          <div>
+            <h1>Daily Attendance</h1>
+            <p class="page-subtitle">Record and review student attendance by date and course.</p>
+          </div>
+          <button id="saveAttendanceBtn" class="btn btn-primary">Save Attendance</button>
+        </div>
+
+        <div class="attendance-controls">
+          <div class="form-group">
+            <label for="attDate" class="form-label">Date</label>
+            <input type="date" id="attDate" class="form-control" />
+          </div>
+          <div class="form-group" style="min-width:240px;">
+            <label for="attCourse" class="form-label">Filter by Course</label>
+            <select id="attCourse" class="form-control">
+              <option value="">All Courses</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="attendance-summary">
+          <div class="att-pill">Present: <span id="countPresent" style="color:var(--success);">0</span></div>
+          <div class="att-pill">Late: <span id="countLate" style="color:var(--warning);">0</span></div>
+          <div class="att-pill">Absent: <span id="countAbsent" style="color:var(--danger);">0</span></div>
+        </div>
+
+        <div class="card">
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Student ID</th>
+                  <th>Name</th>
+                  <th>Course</th>
+                  <th>Status</th>
+                  <th>Remarks</th>
+                </tr>
+              </thead>
+              <tbody id="attendanceTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="js/attendance.js"></script>
+</body>
+</html>

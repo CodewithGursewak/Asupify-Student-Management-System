@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — StudentMS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <section class="auth-hero">
+      <div class="auth-hero-content auth-hero-brand">
+        <img src="assets/images/logo.png" alt="StudentMS Logo" />
+        <span>StudentMS</span>
+      </div>
+      <div class="auth-hero-content auth-hero-headline">
+        <h1>Academic Administration, Simplified.</h1>
+        <p>Access student records, course enrollments, and daily attendance tracking from one clean workspace.</p>
+      </div>
+      <div class="auth-hero-content" style="font-size:0.85rem; opacity:0.8;">
+        Desh bhagat University &bull; Student Information Portal
+      </div>
+    </section>
+
+    <section class="auth-form-panel">
+      <div class="auth-card">
+        <h2>Welcome back</h2>
+        <p class="auth-subtitle">Sign in to manage student records and courses.</p>
+
+        <form id="loginForm">
+          <div class="form-group" style="margin-bottom:16px;">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" id="email" class="form-control" placeholder="admin@studentms.edu" required />
+          </div>
+          <div class="form-group" style="margin-bottom:16px;">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" id="password" class="form-control" placeholder="Enter your password" required />
+          </div>
+          <div id="authError" class="form-error" style="margin-bottom:12px;"></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Sign In</button>
+        </form>
+
+        <div class="auth-footer-link">
+          Don’t have an account? <a href="register.html">Create account</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

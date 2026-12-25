@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Student — StudentMS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar"></aside>
+    <div class="main-wrapper">
+      <header id="topbar" class="topbar"></header>
+      <main class="page-content">
+        <div class="page-header">
+          <div>
+            <h1>Add New Student</h1>
+            <p class="page-subtitle">Enroll a new student into the database.</p>
+          </div>
+          <a href="students.html" class="btn btn-secondary">&larr; Back to Students</a>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <form id="addStudentForm" class="form-grid">
+              <div class="form-section-title">Personal Information</div>
+              <div class="form-group">
+                <label for="first_name" class="form-label">First Name *</label>
+                <input type="text" id="first_name" name="first_name" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label for="last_name" class="form-label">Last Name *</label>
+                <input type="text" id="last_name" name="last_name" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address *</label>
+                <input type="email" id="email" name="email" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="text" id="phone" name="phone" class="form-control" placeholder="+1 555-000-0000" />
+              </div>
+              <div class="form-group">
+                <label for="date_of_birth" class="form-label">Date of Birth</label>
+                <input type="date" id="date_of_birth" name="date_of_birth" class="form-control" />
+              </div>
+              <div class="form-group">
+                <label for="gender" class="form-label">Gender</label>
+                <select id="gender" name="gender" class="form-control">
+                  <option value="Female">Female</option>
+                  <option value="Male">Male</option>
+                  <option value="Non-binary">Non-binary</option>
+                  <option value="Prefer not to say">Prefer not to say</option>
+                </select>
+              </div>
+              <div class="form-group full-width">
+                <label for="address" class="form-label">Address</label>
+                <input type="text" id="address" name="address" class="form-control" placeholder="Street, City, State" />
+              </div>
+
+              <div class="form-section-title">Academic Details</div>
+              <div class="form-group">
+                <label for="student_code" class="form-label">Student ID (optional, auto-generated if blank)</label>
+                <input type="text" id="student_code" name="student_code" class="form-control" placeholder="STU-2026-009" />
+              </div>
+              <div class="form-group">
+                <label for="course_id" class="form-label">Course / Program</label>
+                <select id="course_id" name="course_id" class="form-control">
+                  <option value="">-- Select Course --</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="enrollment_date" class="form-label">Enrollment Date</label>
+                <input type="date" id="enrollment_date" name="enrollment_date" class="form-control" />
+              </div>
+              <div class="form-group">
+                <label for="semester" class="form-label">Semester</label>
+                <input type="text" id="semester" name="semester" class="form-control" value="Semester 1" />
+              </div>
+              <div class="form-group">
+                <label for="gpa" class="form-label">GPA (0.00 - 4.00)</label>
+                <input type="number" id="gpa" name="gpa" step="0.01" min="0" max="4" class="form-control" value="3.50" />
+              </div>
+              <div class="form-group">
+                <label for="status" class="form-label">Status</label>
+                <select id="status" name="status" class="form-control">
+                  <option value="Active">Active</option>
+                  <option value="Inactive">Inactive</option>
+                  <option value="Graduated">Graduated</option>
+                  <option value="Suspended">Suspended</option>
+                </select>
+              </div>
+
+              <div class="form-section-title">Guardian &amp; Notes</div>
+              <div class="form-group">
+                <label for="guardian_name" class="form-label">Guardian Name</label>
+                <input type="text" id="guardian_name" name="guardian_name" class="form-control" />
+              </div>
+              <div class="form-group">
+                <label for="guardian_phone" class="form-label">Guardian Phone</label>
+                <input type="text" id="guardian_phone" name="guardian_phone" class="form-control" />
+              </div>
+              <div class="form-group full-width">
+                <label for="notes" class="form-label">Additional Notes</label>
+                <textarea id="notes" name="notes" rows="3" class="form-control"></textarea>
+              </div>
+
+              <div class="form-group full-width form-actions">
+                <a href="students.html" class="btn btn-secondary">Cancel</a>
+                <button type="submit" class="btn btn-primary">Save Student</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="js/add-student.js"></script>
+</body>
+</html>

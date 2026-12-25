@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — StudentMS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/students.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar"></aside>
+    <div class="main-wrapper">
+      <header id="topbar" class="topbar"></header>
+      <main class="page-content">
+        <div class="page-header">
+          <div>
+            <h1>Academic Overview</h1>
+            <p class="page-subtitle">Real-time summary of students, courses, and attendance.</p>
+          </div>
+          <a href="add-student.html" class="btn btn-primary">+ Add Student</a>
+        </div>
+
+        <section class="stats-grid">
+          <div class="stat-card">
+            <div>
+              <div class="stat-label">Total Students</div>
+              <div id="statTotalStudents" class="stat-value">0</div>
+              <div id="statActiveStudents" class="stat-meta">0 active</div>
+            </div>
+            <div class="stat-icon">S</div>
+          </div>
+          <div class="stat-card">
+            <div>
+              <div class="stat-label">Active Courses</div>
+              <div id="statTotalCourses" class="stat-value">0</div>
+              <div class="stat-meta">Across departments</div>
+            </div>
+            <div class="stat-icon">C</div>
+          </div>
+          <div class="stat-card">
+            <div>
+              <div class="stat-label">Average GPA</div>
+              <div id="statAvgGpa" class="stat-value">0.00</div>
+              <div class="stat-meta">4.00 scale</div>
+            </div>
+            <div class="stat-icon">G</div>
+          </div>
+          <div class="stat-card">
+            <div>
+              <div class="stat-label">Attendance Rate</div>
+              <div id="statAttendanceRate" class="stat-value">0%</div>
+              <div class="stat-meta">Present &amp; Late</div>
+            </div>
+            <div class="stat-icon">A</div>
+          </div>
+        </section>
+
+        <section class="dashboard-grid">
+          <div class="card">
+            <div class="card-header">
+              <h2 class="card-title">Recent Students</h2>
+              <a href="students.html" class="btn btn-secondary btn-sm">View All</a>
+            </div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Student</th>
+                    <th>Course</th>
+                    <th>GPA</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="recentStudentsBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2 class="card-title">Course Enrollment</h2>
+              <a href="courses.html" class="btn btn-secondary btn-sm">Manage</a>
+            </div>
+            <div class="card-body">
+              <div id="courseDistributionList" class="progress-list"></div>
+              <div class="quick-actions">
+                <a href="add-student.html" class="btn btn-primary btn-sm">New Student</a>
+                <a href="attendance.html" class="btn btn-secondary btn-sm">Mark Attendance</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

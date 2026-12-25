@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — StudentMS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <section class="auth-hero">
+      <div class="auth-hero-content auth-hero-brand">
+        <img src="assets/images/logo.png" alt="StudentMS Logo" />
+        <span>StudentMS</span>
+      </div>
+      <div class="auth-hero-content auth-hero-headline">
+        <h1>Join the Academic Portal</h1>
+        <p>Create an administrator or staff account to start managing student records and attendance.</p>
+      </div>
+      <div class="auth-hero-content" style="font-size:0.85rem; opacity:0.8;">
+        Desh bhagat University &bull; Student Information Portal
+      </div>
+    </section>
+
+    <section class="auth-form-panel">
+      <div class="auth-card">
+        <h2>Create account</h2>
+        <p class="auth-subtitle">Enter your details to register.</p>
+
+        <form id="registerForm">
+          <div class="form-group" style="margin-bottom:14px;">
+            <label for="name" class="form-label">Full Name</label>
+            <input type="text" id="name" class="form-control" placeholder="Dr. Alex Morgan" required />
+          </div>
+          <div class="form-group" style="margin-bottom:14px;">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" id="email" class="form-control" placeholder="alex@studentms.edu" required />
+          </div>
+          <div class="form-group" style="margin-bottom:14px;">
+            <label for="department" class="form-label">Department</label>
+            <input type="text" id="department" class="form-control" placeholder="Academic Affairs" value="Academic Affairs" />
+          </div>
+          <div class="form-group" style="margin-bottom:16px;">
+            <label for="password" class="form-label">Password (min 6 characters)</label>
+            <input type="password" id="password" class="form-control" minlength="6" placeholder="Create a strong password" required />
+          </div>
+          <div id="authError" class="form-error" style="margin-bottom:12px;"></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Create Account</button>
+        </form>
+
+        <div class="auth-footer-link">
+          Already have an account? <a href="login.html">Sign in</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>
